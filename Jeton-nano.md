@@ -33,11 +33,16 @@ USB wifi동글을 사용해도 되지만 추후 블루투스 등의 확장성을
 이곳에서 우분투 기반의 Jetpack이 포함된 파일을 다운로드 하여 SD카드에 퓨징할 수 있도록 친절하게 알려주고 있다.  
 * 가능하면 Etcher 프로그램으로 하는게 제일 속편하다. 명령어로는 SD카드 인식 상태에 따라 명령어를 다르게 해야한다.
 
-# 2-1. 시작하기  
-한국어로 된 Jetson nano에 대한 여러 블로그나 또는 뉴스.. 정보들 또한 'NVIDIA 시작하기'에서 조차 5V 2A 를 권장하고 있다.  
-Micro-USB 로 전원을 인가하라고 하지만 글쓴이는 아무리 해도 작동이 되지 않았다.  
+# 2-1. 시작하기 전원문제    
+한국어로 된 Jetson nano에 대한 여러 블로그나 또는 뉴스.. 정보들 또한 'NVIDIA 시작하기'에서 조차 5V 2A 를 권장하고 있다. Micro-USB 로 전원을 인가하라고 하지만 글쓴이는 아무리 해도 작동이 되지 않았다.  
 결론은 불가능하며, Jetbot 같은 독립된 구동 환경에서 Micro-USB를 통해 작동을 할 수 있다.  
 그렇다면, 모니터와 키보드, 마우스 등의 부가장치를 함께 구동하여 작업하는 환경에서는 어떻게 해야할까 ? 5V 4A 별도 어댑터를 통해 전원을 인가하여야 한다.  
+* Nano는 세가지 방식으로 전원인가를 할 수 있는데 Micro-usb, GPIO Header(2개의 5V 3A Pin이 존재하며, 총 6A까지 가능), 그리고 Barrel Jack 커넥터를 통한 5V 4A 방식이 있다.
+* Jetson Nano 모듈만 가동하는데 10와트가 필요하다. 간단하게 생각해보더라도 5V 2A의 Micro-USB로 전체 키트를 구동하는데 부족함을 알수있다.  
+* 결론은 Barrel Jack을 통해 5V 4A를 인가해주면 된다.   
+
+추천하기로는 Adafruit 4A @ 5V power supply를 사용하라고 대부분 아마존 구매처라 네이버 검색을 통해 제일 만만한곳을 골라보았따.  
+[5V4A어댑터 구매처](http://www.compuzone.co.kr/product/product_detail.htm?ProductNo=507309&banner_check=naver&NaPm=ct%3Djv4y7pv4%7Cci%3D18293e8d8fd9bc012113ceb5bb13ff365f2f4b29%7Ctr%3Dslsl%7Csn%3D116863%7Chk%3De14183a23602aa682db413db557ee0a32aed871c) Barrel Jack 외경 내경이 5.5mm / 2.1mm임을 주의하여야 한다.
 
 
   
