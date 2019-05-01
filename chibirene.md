@@ -1,6 +1,6 @@
 Chibirene Ver1.0.
 
-2016년 Aerospace Applied Electronics AE480 수업
+2016년 Aerospace Applied Electronics AE480 Project
 
 목표 : embedded CPU를 이용한 실용 시스템 제작실습 
 
