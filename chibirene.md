@@ -12,3 +12,6 @@ Chibirene Ver1.0.
   - 서보를 이용한 간식통 제어가 가능하다
 
 ![](https://lh3.googleusercontent.com/XPoatnTwI1A1i3W22He47Hf8A2RWNo9HSGMwdVQdwpwlXgIoRw5NoR9ozOn2dScFsuAE1ciijczQCUCO5cb2n9dV8xVZEvpp2xWqGUv0MLoIf-AeOn5fdqsHdzKZ63UHo42CqRB91-M)
+
+
+[치비린 동영상] (https://youtu.be/7vuvsbTdzr8)
