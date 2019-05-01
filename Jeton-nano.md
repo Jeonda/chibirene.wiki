@@ -41,8 +41,10 @@ USB wifi동글을 사용해도 되지만 추후 블루투스 등의 확장성을
 * Jetson Nano 모듈만 가동하는데 10와트가 필요하다. 간단하게 생각해보더라도 5V 2A의 Micro-USB로 전체 키트를 구동하는데 부족함을 알수있다.  
 * 결론은 Barrel Jack을 통해 5V 4A를 인가해주면 된다.   
 
-추천하기로는 Adafruit 4A @ 5V power supply를 사용하라고 대부분 아마존 구매처라 네이버 검색을 통해 제일 만만한곳을 골라보았따.  
-[5V4A어댑터 구매처](http://www.compuzone.co.kr/product/product_detail.htm?ProductNo=507309&banner_check=naver&NaPm=ct%3Djv4y7pv4%7Cci%3D18293e8d8fd9bc012113ceb5bb13ff365f2f4b29%7Ctr%3Dslsl%7Csn%3D116863%7Chk%3De14183a23602aa682db413db557ee0a32aed871c) Barrel Jack 외경 내경이 5.5mm / 2.1mm임을 주의하여야 한다.
+추천하기로는 Adafruit 4A @ 5V power supply를 사용하라고 하지만 대부분 아마존이라 네이버 검색을 통해 제일 만만한곳을 골라보았따.  
+[5V4A어댑터 구매처](http://www.compuzone.co.kr/product/product_detail.htm?ProductNo=507309&banner_check=naver&NaPm=ct%3Djv4y7pv4%7Cci%3D18293e8d8fd9bc012113ceb5bb13ff365f2f4b29%7Ctr%3Dslsl%7Csn%3D116863%7Chk%3De14183a23602aa682db413db557ee0a32aed871c) Barrel Jack 외경 내경이 5.5mm / 2.1mm임을 주의하여야 한다.  
+
+---- 2019년 5월 1일 주문하여 택배가 오면 업데이트 하겠습니다.
 
 
   
