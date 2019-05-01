@@ -26,7 +26,9 @@ USB wifi동글을 사용해도 되지만 추후 블루투스 등의 확장성을
 * 권장의 의미는 여러 사용자가 다양한 모델을 사용해보고 있지만 더 상위의 모듈이더라도 지원 되지 않는 경우를 보았다.
 * 위 wifi 모듈은 레노버 또는 HP 노트북에 들어가는 모듈이므로 중고나라나 알리에서도 저렴하게 판매를 하고 있다.  
 * 작성자가 구입한 알리 경로는 다음과 같다
-  [Intel 8265 NGW](https://www.aliexpress.com/item/Dual-Band-2-4G-5Ghz-Wifi-Bluetooth-Wlan-For-Intel-8265NGW-Wireless-AC-8265-NGFF-802/32847646700.html?spm=a2g0s.9042311.0.0.76bf4c4dQGU4mD)
+  [Intel 8265 NGW](https://www.aliexpress.com/item/Dual-Band-2-4G-5Ghz-Wifi-Bluetooth-Wlan-For-Intel-8265NGW-Wireless-AC-8265-NGFF-802/32847646700.html?spm=a2g0s.9042311.0.0.76bf4c4dQGU4mD)  
+* 이 외 Jetbot 에 필요한 부품 스펙 또는 경로는 다음과 같다  
+[하드웨어 리스트](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials)
   
 
 # 2. 시작하기  
