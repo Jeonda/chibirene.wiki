@@ -21,14 +21,11 @@ Jetson Nano를 가지기 위해서는 직구를 하던가 한컴MDS 에서 주�
 구매시 물류비 10500원 을 추가하는 이상한 옵션만 있었지만 요즘은 jetpack까지 설치된 sd 카드와 wifi 모듈도 같이 판매를 하나 비싸다  
 별도의 저장장치가 포함되어 있지 않기에 microSD 카드를 구매하여야 하며, 최소 16GB 이상의 스펙을 요구한다.  
 USB wifi동글을 사용해도 되지만 추후 블루투스 등의 확장성을 고려한다면 모듈을 구매하는편이 좋은것같다.  
-* usb 동글은 Edimax EW-7811Un 권장하고 있으며,  
-* wifi 모듈은 Intel 8265NGW 을 권장하고 있다. 
+* usb 동글은 Edimax EW-7811Un 권장하고 있으며, wifi 모듈은 Intel 8265NGW 을 권장하고 있다. 
 * 권장의 의미는 여러 사용자가 다양한 모델을 사용해보고 있지만 더 상위의 모듈이더라도 지원 되지 않는 경우를 보았다.
-* 위 wifi 모듈은 레노버 또는 HP 노트북에 들어가는 모듈이므로 중고나라나 알리에서도 저렴하게 판매를 하고 있다.  
-* 작성자가 구입한 알리 경로는 다음과 같다
-  [Intel 8265 NGW](https://www.aliexpress.com/item/Dual-Band-2-4G-5Ghz-Wifi-Bluetooth-Wlan-For-Intel-8265NGW-Wireless-AC-8265-NGFF-802/32847646700.html?spm=a2g0s.9042311.0.0.76bf4c4dQGU4mD)  
-* 이 외 Jetbot 에 필요한 부품 스펙 또는 경로는 다음과 같다  
-[하드웨어 리스트](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials)
+* 위 wifi 모듈은 레노버 또는 HP 노트북에 들어가는 모듈이므로 혹시 집에 안쓰는 노트북이 있다면 뜯어보자.  
+* 중고나라나 알리에서도 저렴하게 판매를 하고 있다. 작성자가 구입한 알리 경로는 다음과 같다. [Intel 8265 NGW](https://www.aliexpress.com/item/Dual-Band-2-4G-5Ghz-Wifi-Bluetooth-Wlan-For-Intel-8265NGW-Wireless-AC-8265-NGFF-802/32847646700.html?spm=a2g0s.9042311.0.0.76bf4c4dQGU4mD)  
+* 이 외 Jetbot 에 필요한 부품 스펙 또는 경로는 다음과 같다.[하드웨어 리스트](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials)
   
 
 # 2. 시작하기  
