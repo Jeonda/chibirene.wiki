@@ -29,8 +29,9 @@ USB wifi동글을 사용해도 되지만 추후 블루투스 등의 확장성을
   [Intel 8265 NGW](https://www.aliexpress.com/item/Dual-Band-2-4G-5Ghz-Wifi-Bluetooth-Wlan-For-Intel-8265NGW-Wireless-AC-8265-NGFF-802/32847646700.html?spm=a2g0s.9042311.0.0.76bf4c4dQGU4mD)
   
 
-# 1. 시작하기  
-
+# 2. 시작하기  
+[Jetson Nano 시작하기](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#intro)
+이곳에서 우분투 기반의 Jetpack이 포함된 파일을 다운로드 하여 SD카드에 퓨징할 수 있도록 친절하게 알려주고 있다. 
 
 
 
