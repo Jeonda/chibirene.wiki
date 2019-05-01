@@ -12,7 +12,7 @@ Jetson 디바이스 중 가장 작은 크기
 ![](https://lh3.googleusercontent.com/PS03YhtJ-YbIFtjSvXpvq0shNY82j_tLGcY_0J1LRZFLZT6NiUtRkQGgAXEHfgDWsXnyx-TfmaFs8-PC_ZlczU7j8TOKHE8GnldrEH_esy7NoCukVgRM-KrLvVFL5CQyyEavPBwY8sk)
 
 
-#0. 개인적인 생각
+0. 개인적인 생각  
 저전력 온보드 장치로서 라즈베리파이와 비슷한 크기이다.   
 Jetson TX2에 비하면 성능이야 당연히 낮지만 그만큼 저렴한 가격과 별도의 캐리어 보드(20~30만원 상당)가 필요없다는것이 큰 장점이라 생각한다.
 USB C type과 오디오출력단자, RTC 자리가 있음에도 추가하지 않은건 단가(?)때문이거나 추후 업그레이드 버전이 나올수도 있음을 짐작해볼수있다.
