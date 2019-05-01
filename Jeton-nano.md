@@ -12,13 +12,13 @@ Jetson 디바이스 중 가장 작은 크기
 ![](https://lh3.googleusercontent.com/PS03YhtJ-YbIFtjSvXpvq0shNY82j_tLGcY_0J1LRZFLZT6NiUtRkQGgAXEHfgDWsXnyx-TfmaFs8-PC_ZlczU7j8TOKHE8GnldrEH_esy7NoCukVgRM-KrLvVFL5CQyyEavPBwY8sk)
 
 
-0. 개인적인 생각
-저전력 온보드 장치로서 라즈베리파이와 비슷한 크기이다. 
+#0. 개인적인 생각
+저전력 온보드 장치로서 라즈베리파이와 비슷한 크기이다.   
 Jetson TX2에 비하면 성능이야 당연히 낮지만 그만큼 저렴한 가격과 별도의 캐리어 보드(20~30만원 상당)가 필요없다는것이 큰 장점이라 생각한다.
 USB C type과 오디오출력단자, RTC 자리가 있음에도 추가하지 않은건 단가(?)때문이거나 추후 업그레이드 버전이 나올수도 있음을 짐작해볼수있다.
 
-1. 준비하기
-Jetson Nano를 가지기 위해서는 직구를 하던가 한컴MDS 에서 주문할 수 있다
+1. 준비하기  
+Jetson Nano를 가지기 위해서는 직구를 하던가 한컴MDS 에서 주문할 수 있다  
 [구매하기](http://www.mdsshop.co.kr/product/detail.html?product_no=134&cate_no=1&display_group=6)
 (4월 초에 구매했지만 재고탓에 한달정도 기다렸지만 요즘은 어떤지 모르겠다)
 
@@ -28,12 +28,10 @@ Jetson Nano를 가지기 위해서는 직구를 하던가 한컴MDS 에서 주�
   - usb 동글은 Edimax EW-7811Un 권장하고 있으며,
   - wifi 모듈은 Intel 8265NGW 을 권장하고 있다. 
   권장의 의미는 여러 사용자가 다양한 모델을 사용해보고 있지만 더 상위의 모듈이더라도 지원 되지 않는 경우를 보았다.
-  위 wifi 모듈은 레노버 또는 HP 노트북에 들어가는 모듈이므로 중고나라나 알리에서도 저렴하게 판매를 하고 있다.
-  작성자가 구입한 알리 경로는 다음과 같다
+  위 wifi 모듈은 레노버 또는 HP 노트북에 들어가는 모듈이므로 중고나라나 알리에서도 저렴하게 판매를 하고 있다.  
+  작성자가 구입한 알리 경로는 다음과 같다  
   [Intel 8265 NGW](https://www.aliexpress.com/item/Dual-Band-2-4G-5Ghz-Wifi-Bluetooth-Wlan-For-Intel-8265NGW-Wireless-AC-8265-NGFF-802/32847646700.html?spm=a2g0s.9042311.0.0.76bf4c4dQGU4mD)
   
-
-
 
 1. 시작하기
 
