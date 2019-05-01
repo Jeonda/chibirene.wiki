@@ -30,7 +30,7 @@ USB wifi동글을 사용해도 되지만 추후 블루투스 등의 확장성을
   
 
 # 2. 시작하기  
-[Jetson Nano 시작하기](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#intro)
+[Jetson Nano 시작하기](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#write)
 이곳에서 우분투 기반의 Jetpack이 포함된 파일을 다운로드 하여 SD카드에 퓨징할 수 있도록 친절하게 알려주고 있다. 
 
 
