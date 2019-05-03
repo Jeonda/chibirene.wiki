@@ -45,8 +45,7 @@ USB wifi동글을 사용해도 되지만 추후 블루투스 등의 확장성을
 
 추가로 Micro-USB 전원사용이 기본설정되어 있으므로, 점퍼커넥트를 통해 하드웨어적으로 Barrel Jack 쪽을 사용할거라고 해주어야 한다. 방법은 점퍼커넥터로 J48 핀에 꽂아주어야 한다. [디바이스마트](https://www.devicemart.co.kr/goods/view?no=1077104)  
 팁이라면.. 주변에 오래된 구형 HDD가 있다면 핀을 한번 살펴보자. 그곳에 원하는것이 꽂혀있을 수 있다!! 글쓴이는 그렇게 겟
-![](https://i1.wp.com/www.jetsonhacks.com/wp-content/uploads/2019/04/JumperInstall.jpg?w=2032&ssl=1)
-
+![](https://drive.google.com/open?id=1fnq10Yhooe5xuuQHdEnoi2UH2w7rlhmp)
 
 
 ---- 2019년 5월 1일 파워어댑터를 주문하여 택배가 오면 작동시켜보고 업데이트 하겠습니다.
