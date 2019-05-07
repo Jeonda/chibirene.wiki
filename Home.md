@@ -7,4 +7,4 @@ Welcome to the chibirene wiki!
 # Jetson nano
 1. [Jetson Nano 시작 ](https://github.com/Jeonda/chibirene/wiki/Jeton-nano)
    - [ubuntu 기본설정](https://github.com/Jeonda/chibirene/wiki/ubuntu-%EA%B8%B0%EB%B3%B8%EC%84%B8%ED%8C%85)
-   - [Jetson Nano 카메라](https://github.com/Jeonda/chibirene/wiki/Hello-AI-World-(Demo))
+   - [Jetson Nano 카메라](https://github.com/Jeonda/chibirene/wiki/MIPI-CSI-Camera)
