@@ -52,6 +52,9 @@ USB wifi동글을 사용해도 되지만 추후 블루투스 등의 확장성을
 NVIDA에서는 Nano의 Display가 HDMI or DP를 지원하며 HDMI to DVI는 지원하지 않는다고 기술하고 있다.  
 HDMI to RGB도 지원하지 않으며 DP to DVI or RGB도 지원하지 않음을 확인하였다.  
 
+# 2-2. 시작하기 부팅
+퓨징된 microSD 카드와 5V 4A의 Barrel Jack 연결, HDMI or DP 직접 연결한 모니터까지 모두 연결하였다면 전원을 인가하여보자. 
+일반 데스크탑이나 노트북에 비해서는 부팅이 다소 느리니 인내심을 가지고 기다리면 NVIDIA 로고가 화면에 뜨면서 부팅됨을 확인할수있다.
 
 
 
