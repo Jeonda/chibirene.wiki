@@ -6,4 +6,4 @@ Welcome to the chibirene wiki!
 
 # Jetson nano
 1. [Jetson Nano는? ](https://github.com/Jeonda/chibirene/wiki/Jeton-nano)
-
+2. [Jetson Nano 데모](https://github.com/Jeonda/chibirene/wiki/Hello-AI-World-(Demo))
