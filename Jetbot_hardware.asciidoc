@@ -25,4 +25,4 @@ https://www.aliexpress.com/item/Standard-IIC-I2C-TB6612-Mosfet-Stepper-Motor-PCA
   
 
 기타.. 케이블과 배터리(5V 3A 출력)은 주변에서 쉽게 구할 수 있을거라 생각한다.
-
+http://fritzing.org/download/
