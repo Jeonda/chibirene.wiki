@@ -24,3 +24,5 @@ https://www.aliexpress.com/item/DIYmall-PiOLED-I2C-0-91inch-OLED-128x32-SSD1306-
 https://www.aliexpress.com/item/Standard-IIC-I2C-TB6612-Mosfet-Stepper-Motor-PCA9685-PWM-Servo-Driver-Shield-V2-For-Arduino-Robot/32886535616.html?spm=a2g0s.9042311.0.0.5e8f4c4dy4fuiI[모터 드라이버 쉴드] 7천원대  
   
 
+기타.. 케이블과 배터리(5V 3A 출력)은 주변에서 쉽게 구할 수 있을거라 생각한다.
+
