@@ -13,4 +13,14 @@ https://smartstore.naver.com/ic11401/products/571503108?NaPm=ct%3Djvgaxhuo%7Cci%
 
 https://www.aliexpress.com/item/Dual-Band-2-4G-5Ghz-Wifi-Bluetooth-Wlan-For-Intel-8265NGW-Wireless-AC-8265-NGFF-802/32847646700.html?spm=a2g0s.9042311.0.0.76bf4c4dQGU4mD[와이파이/블루투스 모듈] 2만원대  
 
+http://www.compuzone.co.kr/product/product_detail.htm?ProductNo=507309&banner_check=naver&NaPm=ct%3Djv4y7pv4%7Cci%3D18293e8d8fd9bc012113ceb5bb13ff365f2f4b29%7Ctr%3Dslsl%7Csn%3D116863%7Chk%3De14183a23602aa682db413db557ee0a32aed871c[5V4A 어댑터] 1만원대  
+
+https://www.aliexpress.com/item/ShenzhenMaker-Store-IMX219-Camera-Module-for-the-official-Raspberry-Pi-Camera-Board-V2-160-degree-FoV/32954101085.html?spm=a2g0s.9042311.0.0.6f2c4c4dvCgypq[광각렌즈(라즈베리파이 카메라 교체용)]  1.8만원대  
+
+https://www.aliexpress.com/item/Raspberry-Pi-Camera-Module-V2-8MP-1080P30-Raspberry-Pi-NoIR-Camera-Module-V2-8MP-1080P30/32835691652.html?spm=2114.search0604.3.41.7ed6450eQwCaZh&ws_ab_test=searchweb0_0,searchweb201602_2_10065_10068_319_10059_10884_317_10887_10696_321_322_10084_453_10083_454_10103_10618_10307_537_536,searchweb201603_52,ppcSwitch_0&algo_expid=f2fbae23-908c-4f58-ae9d-0070abc7c55f-6&algo_pvid=f2fbae23-908c-4f58-ae9d-0070abc7c55f&transAbTest=ae803_3[라즈베리파이 카메라 v2 ] 2.5만원대  
+
+https://www.aliexpress.com/item/DIYmall-PiOLED-I2C-0-91inch-OLED-128x32-SSD1306-Blue-for-RPI-Raspberry-Pi-1-B-Pi/33003764826.html?spm=a2g0s.9042311.0.0.5e8f4c4dy4fuiI[Pi OLED] 5천원대  
+
+https://www.aliexpress.com/item/Standard-IIC-I2C-TB6612-Mosfet-Stepper-Motor-PCA9685-PWM-Servo-Driver-Shield-V2-For-Arduino-Robot/32886535616.html?spm=a2g0s.9042311.0.0.5e8f4c4dy4fuiI[모터 드라이버 쉴드] 7천원대  
+  
 
