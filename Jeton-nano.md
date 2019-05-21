@@ -47,6 +47,11 @@ USB wifi동글을 사용해도 되지만 추후 블루투스 등의 확장성을
 팁이라면.. 주변에 오래된 구형 HDD가 있다면 핀을 한번 살펴보자. 그곳에 원하는것이 꽂혀있을 수 있다!! 글쓴이는 그렇게 겟
 ![](https://lh4.googleusercontent.com/6fBx4caU2oF53QYhVBW4fJwEseXck-SEpfvDeyZCRdhKJxt9ocktJxgShBDQlxhvV0v7hNjRmEmnIS7scGA3ZD9fMEjzJ_HSqTRIwBGQDOpMze-glvjgMlo6tysmVSzWFw7MgiSXlwk)
 
+-------추가 수정
+NVIDIA 포럼에서 2.5A 출력이 되는 어댑터를 통해 Micro-USB 연결시 부팅이 되는걸 검증했다고 한다. 
+주변에 USB 어댑터 중 2.5A이상 되는게 있다면 연결해보면 부팅이 될 것으로 판단된다. 
+
+
 
 # 2-2. 시작하기 Display
 NVIDA에서는 Nano의 Display가 HDMI or DP를 지원하며 HDMI to DVI는 지원하지 않는다고 기술하고 있다.  
