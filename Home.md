@@ -11,3 +11,5 @@ Welcome to the chibirene wiki!
 
 # Jetbot 따라하기
 1. [Jetbot 하드웨어](https://github.com/Jeonda/chibirene/wiki/Jetbot_hardware)
+
+2. [Jetbot 소프트웨어](https://github.com/Jeonda/chibirene/wiki/Jetbot_software)
