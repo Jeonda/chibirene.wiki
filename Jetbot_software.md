@@ -5,3 +5,6 @@ Software
    - lxdm 설치 후 주변기기 제거하여 부팅하면 와이파이 연결이 안됨.
    - lxdm 설치 필요 : 메모리가 부족하면 카메라 관련 리소스를 많이 차지하여 예제 실행이 안됨
 
+rsync 하기전에 sudo apt-get upgrade 와 update 필요
+
+https://www.zaferarican.com/post/how-to-save-1gb-memory-on-jetson-nano-by-installing-lubuntu-desktop
