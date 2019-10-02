@@ -18,3 +18,24 @@ https://medium.com/@jones.0bj3/wireless-networking-for-the-jetson-nano-and-rpi-5
 
 
 https://devtalk.nvidia.com/default/topic/1049266/jetson-nano/headless-os/2
+text 모드로 진입 (메모리 확보위해)
+sudo systemctl enable multi-user.target
+sudo systemctl set-default multi-user.target
+wifi 설정하기 
+4-edit the hostname /etc/hostname and /etc/hosts
+5-edit /etc/network/interfaces so it looked like this:
+auto wlan0
+iface wlan0 inet dhcp
+wpa-driver wext
+wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+6-create /etc/wpa_supplicant/wpa_supplicant.conf so it looked like this:
+country=US
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+
+network={
+ssid="SD-DIYRoboCar"
+psk="SDrobocars2017"
+id_str="home"
+priority=30
+}
