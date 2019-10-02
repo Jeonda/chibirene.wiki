@@ -16,3 +16,5 @@ lxdm 설치 후 wifi 자동 연결이 안된다. ㅠㅠ
 https://medium.com/@jones.0bj3/wireless-networking-for-the-jetson-nano-and-rpi-504868dd1b3a
 
 
+
+https://devtalk.nvidia.com/default/topic/1049266/jetson-nano/headless-os/1
