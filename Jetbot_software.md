@@ -39,3 +39,7 @@ psk="SDrobocars2017"
 id_str="home"
 priority=30
 }
+
+
+메모리 스왑 필요 함~~
+https://opencourse.tistory.com/224
