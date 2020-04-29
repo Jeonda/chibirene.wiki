@@ -44,3 +44,14 @@ priority=30
 메모리 스왑 필요 함~~
 https://opencourse.tistory.com/224
 https://www.jetsonhacks.com/2019/04/14/jetson-nano-use-more-memory/
+
+
+
+To disable GUI on boot, run:
+$sudo systemctl set-default multi-user.target
+To enable GUI again issue the command:
+$sudo systemctl set-default graphical.target
+To start Gui session on a system without a current GUI just execute:
+$sudo systemctl start gdm3.service
+memory check
+$ free -m
